@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T13:00:00+08:00",
+  "updated": "2026-12-27T13:05:00+08:00",
   "watch": {
     "version": "1.0.4",
     "versionCode": 5,
@@ -25,16 +25,17 @@
       "关于页"
     ],
     "sync": {
-      "version": "1.1.0",
-      "versionCode": 4,
-      "url": "https://bc426.github.io/furryai-site/download/FurryAI_Sync_v1.1.0.apk",
-      "mirror": "https://github.com/bc426/furryai-site/releases/download/v1.1.0/FurryAI_Sync_v1.1.0.apk",
+      "version": "1.1.1",
+      "versionCode": 5,
+      "url": "https://bc426.github.io/furryai-site/download/FurryAI_Sync_v1.1.1.apk",
+      "mirror": "https://github.com/bc426/furryai-site/releases/download/v1.1.1/FurryAI_Sync_v1.1.1.apk",
       "size": 124051,
-      "sha256": "af735bb0a50428e3bc61f06879ec06465d2525ed21bc890f2281b26a450c7d9c",
+      "sha256": "7a25ae66b3940001d1db8e422778d6ac82fd11567762822470291b4559ebbcd1",
       "notes": [
-        "新增：账号登录 / 好友码 / 好友请求 / 1v1 私聊",
-        "新增：设置页填写 Supabase 后端",
-        "同步页与私聊界面排版修复"
+        "加好友改成微信式：输入好友码即出结果",
+        "好友列表显示最近消息、未读红点",
+        "新增「新的朋友」页",
+        "修复搜索无回调的问题"
       ]
     }
   }
