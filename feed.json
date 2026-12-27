@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T13:15:00+08:00",
+  "updated": "2026-12-27T13:40:00+08:00",
   "watch": {
     "version": "1.0.4",
     "versionCode": 5,
@@ -16,15 +16,11 @@
     ]
   },
   "phone": {
-    "version": "3.1",
-    "url": "https://bc426.github.io/furryai-site/download/FurryAI_v3.1.apk",
-    "mirror": "https://github.com/bc426/furryai-site/releases/download/v3.1/FurryAI_v3.1.apk",
+    "version": "3.2",
+    "url": "https://bc426.github.io/furryai-site/download/FurryAI_v3.2.apk",
+    "mirror": "https://github.com/bc426/furryai-site/releases/download/v3.2/FurryAI_v3.2.apk",
     "size": 119870,
-    "sha256": "48a4f77824e2608e8b1bff04aab8aca3cd41c911160fd4af55bbbba501b902d1",
-    "notes": [
-      "新增好友码加好友、好友请求、1v1 私聊",
-      "AI 对话 / 联网搜索 / 兽聚档案保持不变"
-    ],
+    "sha256": "4de0f20d8d202e8445c09becba1a1ab73eaf2fc75bb2d39913aa9a04a1fe11a0",
     "sync": {
       "version": "1.1.1",
       "versionCode": 5,
@@ -38,6 +34,11 @@
         "新增「新的朋友」页",
         "修复搜索无回调的问题"
       ]
-    }
+    },
+    "notes": [
+      "内置账号服务器，注册即用",
+      "好友码加人 / 好友请求 / 1v1 私聊",
+      "AI 对话、联网搜索、兽聚档案不变"
+    ]
   }
 }
