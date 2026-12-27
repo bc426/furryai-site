@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T12:50:00+08:00",
+  "updated": "2026-12-27T13:00:00+08:00",
   "watch": {
     "version": "1.0.4",
     "versionCode": 5,
@@ -25,16 +25,16 @@
       "关于页"
     ],
     "sync": {
-      "version": "1.0.2",
-      "versionCode": 3,
-      "url": "https://bc426.github.io/furryai-site/download/FurryAI_Sync_v1.0.2.apk",
-      "mirror": "https://github.com/bc426/furryai-site/releases/download/v1.0.2/FurryAI_Sync_v1.0.2.apk",
-      "size": 119955,
-      "sha256": "9db32b485c4147b865afe31eba184526f82a70b62dd0f69fc9d1fe061021ef9c",
+      "version": "1.1.0",
+      "versionCode": 4,
+      "url": "https://bc426.github.io/furryai-site/download/FurryAI_Sync_v1.1.0.apk",
+      "mirror": "https://github.com/bc426/furryai-site/releases/download/v1.1.0/FurryAI_Sync_v1.1.0.apk",
+      "size": 124051,
+      "sha256": "af735bb0a50428e3bc61f06879ec06465d2525ed21bc890f2281b26a450c7d9c",
       "notes": [
-        "JS 桥加域名白名单，只允许 https",
-        "外部链接改在系统浏览器打开",
-        "同步页排版修复"
+        "新增：账号登录 / 好友码 / 好友请求 / 1v1 私聊",
+        "新增：设置页填写 Supabase 后端",
+        "同步页与私聊界面排版修复"
       ]
     }
   }
