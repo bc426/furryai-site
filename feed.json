@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T11:55:00+08:00",
+  "updated": "2026-12-27T12:50:00+08:00",
   "watch": {
     "version": "1.0.4",
     "versionCode": 5,
@@ -25,16 +25,16 @@
       "关于页"
     ],
     "sync": {
-      "version": "1.0.1",
-      "versionCode": 2,
-      "url": "https://bc426.github.io/furryai-site/download/FurryAI_Sync_v1.0.1.apk",
-      "mirror": "https://github.com/bc426/furryai-site/releases/download/v1.0.1/FurryAI_Sync_v1.0.1.apk",
-      "size": 115859,
-      "sha256": "eca9532e606d117255dd1e3b12470e92edcaa13658479e0fb009e5de2544b048",
+      "version": "1.0.2",
+      "versionCode": 3,
+      "url": "https://bc426.github.io/furryai-site/download/FurryAI_Sync_v1.0.2.apk",
+      "mirror": "https://github.com/bc426/furryai-site/releases/download/v1.0.2/FurryAI_Sync_v1.0.2.apk",
+      "size": 119955,
+      "sha256": "9db32b485c4147b865afe31eba184526f82a70b62dd0f69fc9d1fe061021ef9c",
       "notes": [
-        "修复同步页排版重叠",
-        "同步页支持 #sync 直达",
-        "设置页文案更新"
+        "JS 桥加域名白名单，只允许 https",
+        "外部链接改在系统浏览器打开",
+        "同步页排版修复"
       ]
     }
   }
