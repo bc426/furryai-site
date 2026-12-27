@@ -1,28 +1,41 @@
 {
- "updated": "2026-12-27",
- "watch": {
-  "version": "1.0.4",
-  "versionCode": 5,
-  "dataVersion": "2026-12-27",
-  "qa": 20,
-  "events": 14,
-  "size": "104 KB",
-  "url": "https://bc426.github.io/furryai-site/download/FurryAI_watch_v1.0.4.rpk",
-  "mirror": "https://github.com/bc426/furryai-site/releases/download/v1.0.4/FurryAI_watch_v1.0.4.rpk",
-  "notes": [
-   "数据版本 2026-12-27（问答 20 条 / 兽聚 14 个）",
-   "关于页新增「数据版本」与更新入口",
-   "修复按钮文字截断、上滑失灵，所有页面加退出按钮"
-  ]
- },
- "phone": {
-  "version": "3.0",
-  "url": "https://bc426.github.io/furryai-site/download/FurryAI_v3.0.apk",
-  "notes": [
-   "液态玻璃界面与悬浮底栏",
-   "八套主题色",
-   "联网搜索",
-   "关于页"
-  ]
- }
+  "updated": "2026-12-27T11:55:00+08:00",
+  "watch": {
+    "version": "1.0.4",
+    "versionCode": 5,
+    "dataVersion": "2026-12-27",
+    "qa": 20,
+    "events": 14,
+    "size": "104 KB",
+    "url": "https://bc426.github.io/furryai-site/download/FurryAI_watch_v1.0.4.rpk",
+    "mirror": "https://github.com/bc426/furryai-site/releases/download/v1.0.4/FurryAI_watch_v1.0.4.rpk",
+    "notes": [
+      "数据版本 2026-12-27（问答 20 条 / 兽聚 14 个）",
+      "关于页新增「数据版本」与更新入口",
+      "修复按钮文字截断、上滑失灵，所有页面加退出按钮"
+    ]
+  },
+  "phone": {
+    "version": "3.0",
+    "url": "https://bc426.github.io/furryai-site/download/FurryAI_v3.0.apk",
+    "notes": [
+      "液态玻璃界面与悬浮底栏",
+      "八套主题色",
+      "联网搜索",
+      "关于页"
+    ],
+    "sync": {
+      "version": "1.0.1",
+      "versionCode": 2,
+      "url": "https://bc426.github.io/furryai-site/download/FurryAI_Sync_v1.0.1.apk",
+      "mirror": "https://github.com/bc426/furryai-site/releases/download/v1.0.1/FurryAI_Sync_v1.0.1.apk",
+      "size": 115859,
+      "sha256": "eca9532e606d117255dd1e3b12470e92edcaa13658479e0fb009e5de2544b048",
+      "notes": [
+        "修复同步页排版重叠",
+        "同步页支持 #sync 直达",
+        "设置页文案更新"
+      ]
+    }
+  }
 }
