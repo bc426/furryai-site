@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T13:05:00+08:00",
+  "updated": "2026-12-27T13:15:00+08:00",
   "watch": {
     "version": "1.0.4",
     "versionCode": 5,
@@ -16,13 +16,14 @@
     ]
   },
   "phone": {
-    "version": "3.0",
-    "url": "https://bc426.github.io/furryai-site/download/FurryAI_v3.0.apk",
+    "version": "3.1",
+    "url": "https://bc426.github.io/furryai-site/download/FurryAI_v3.1.apk",
+    "mirror": "https://github.com/bc426/furryai-site/releases/download/v3.1/FurryAI_v3.1.apk",
+    "size": 119870,
+    "sha256": "48a4f77824e2608e8b1bff04aab8aca3cd41c911160fd4af55bbbba501b902d1",
     "notes": [
-      "液态玻璃界面与悬浮底栏",
-      "八套主题色",
-      "联网搜索",
-      "关于页"
+      "新增好友码加好友、好友请求、1v1 私聊",
+      "AI 对话 / 联网搜索 / 兽聚档案保持不变"
     ],
     "sync": {
       "version": "1.1.1",
