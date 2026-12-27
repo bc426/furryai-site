@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T13:50:00+08:00",
+  "updated": "2026-12-27T13:56:00+08:00",
   "watch": {
     "version": "1.0.4",
     "versionCode": 5,
@@ -16,11 +16,11 @@
     ]
   },
   "phone": {
-    "version": "3.3",
-    "url": "https://bc426.github.io/furryai-site/download/FurryAI_v3.3.apk",
-    "mirror": "https://github.com/bc426/furryai-site/releases/download/v3.3/FurryAI_v3.3.apk",
+    "version": "3.4",
+    "url": "https://bc426.github.io/furryai-site/download/FurryAI_v3.4.apk",
+    "mirror": "https://github.com/bc426/furryai-site/releases/download/v3.4/FurryAI_v3.4.apk",
     "size": 119870,
-    "sha256": "aa4010a32db3d480e678426247362e4ddd1e5163fa7603b2cc1d4f7a83996581",
+    "sha256": "4a8d576e8679d887b624219d3c2080c8c1d75e4820010747458c4be5cba01784",
     "sync": {
       "version": "1.1.1",
       "versionCode": 5,
@@ -36,9 +36,9 @@
       ]
     },
     "notes": [
-      "兼容模式：提升国产机型安装成功率",
+      "修复好友请求「同意/忽略」失败",
       "内置账号服务器，注册即用",
-      "好友码加人 / 好友请求 / 1v1 私聊"
+      "好友码加人 / 1v1 私聊"
     ]
   }
 }
