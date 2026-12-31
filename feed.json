@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T13:56:00+08:00",
+  "updated": "2026-12-31T19:40:00+08:00",
   "watch": {
     "version": "1.0.4",
     "versionCode": 5,
@@ -16,11 +16,11 @@
     ]
   },
   "phone": {
-    "version": "3.4",
-    "url": "https://bc426.github.io/furryai-site/download/FurryAI_v3.4.apk",
-    "mirror": "https://github.com/bc426/furryai-site/releases/download/v3.4/FurryAI_v3.4.apk",
-    "size": 119870,
-    "sha256": "4a8d576e8679d887b624219d3c2080c8c1d75e4820010747458c4be5cba01784",
+    "version": "3.5",
+    "url": "https://bc426.github.io/furryai-site/download/FurryAI_v3.5.apk",
+    "mirror": "https://github.com/bc426/furryai-site/releases/download/v3.5/FurryAI_v3.5.apk",
+    "size": 156827,
+    "sha256": "4bbe09cd7c5a8e821a181e517f823a510f34600338d8f08d0bc4a00430c3ca30",
     "sync": {
       "version": "1.1.1",
       "versionCode": 5,
@@ -36,9 +36,11 @@
       ]
     },
     "notes": [
-      "修复好友请求「同意/忽略」失败",
-      "内置账号服务器，注册即用",
-      "好友码加人 / 1v1 私聊"
+      "国产模型一键切换：通义千问 / DeepSeek / 智谱 GLM / Kimi / 硅基流动，也可填自建地址",
+      "新增离线模式：不发任何网络请求，只用内置知识库",
+      "自建 SearXNG 搜索、自定义服务器域名确认",
+      "私聊显示发送中 / 已发送 / 失败可重发，发送限流与用词过滤",
+      "重置与清空对话改为二次确认"
     ]
   }
 }
