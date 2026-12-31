@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T20:00:00+08:00",
+  "updated": "2026-12-31T22:05:00+08:00",
   "watch": {
     "version": "1.0.4",
     "versionCode": 5,
@@ -16,11 +16,11 @@
     ]
   },
   "phone": {
-    "version": "3.6",
-    "url": "https://bc426.github.io/furryai-site/download/FurryAI_v3.6.apk",
-    "mirror": "https://github.com/bc426/furryai-site/releases/download/v3.6/FurryAI_v3.6.apk",
+    "version": "3.7",
+    "url": "https://bc426.github.io/furryai-site/download/FurryAI_v3.7.apk",
+    "mirror": "https://github.com/bc426/furryai-site/releases/download/v3.7/FurryAI_v3.7.apk",
     "size": 123966,
-    "sha256": "a947d3fd5afc19719f0548316df77434a915ff112ed2bc30aa7ce2f30370694b",
+    "sha256": "bc4dc146612b047e8eeecd5ce973340ca2bcaf272a25d540b95bb7651f268366",
     "sync": {
       "version": "1.1.1",
       "versionCode": 5,
@@ -36,10 +36,10 @@
       ]
     },
     "notes": [
+      "内置体验额度取消每日上限（改为每分钟最多 10 次的软限流）",
+      "设置页文案修正：直接说明不限条数",
       "免配置体验模式：不填 Key 也能聊，模型 Key 只在服务端",
-      "体验额度按设备每天限额，可在服务端调整，不用再发版",
-      "填了自己的 Key 就优先用自己的，两者互不干扰",
-      "离线模式与体验模式共存，开离线就完全不联网"
+      "填了自己的 Key 就优先用自己的；离线模式完全不联网"
     ]
   }
 }
