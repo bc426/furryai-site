@@ -2,6 +2,6 @@
   "enabled": true,
   "url": "https://furryai-relay.2319537551.workers.dev/v1",
   "model": "glm-4.7-flash",
-  "limit": 20,
-  "note": "体验模式已上线：智谱 glm-4.7-flash 主线，Workers AI 兜底。每台设备每天 20 条。"
+  "limit": 0,
+  "note": "体验模式已上线：智谱 glm-4.7-flash 主线，Workers AI 兜底。不限条数。"
 }
