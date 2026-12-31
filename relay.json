@@ -1,0 +1,7 @@
+{
+  "enabled": false,
+  "url": "",
+  "model": "glm-4.7-flash",
+  "limit": 20,
+  "note": "等 Cloudflare Worker 部署完成后由作者填入 url 并置 enabled=true"
+}
